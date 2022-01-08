@@ -28,12 +28,12 @@ It has an admission LRU window in front of the LFU filter. The admission window 
 
 Here are some benchmarking results for Moka. We used Caffeine cache's [simulator][cache-sim], with a JNI-based Moka driver developed by us. (We will open-source the driver soon)
 
-We are comparing Moka v0.7.0's hit ratios against the followings eviction policies available in the simulator:
+We are comparing Moka v0.7.0's hit ratios against the following eviction policies available in the simulator:
 
 - [Bélády's optimal policy][optimal-policy], for the theoretical upper bound.
 - LRU policy, which is commonly employed in mary cache implementations.
 
-The simulator supports many other eviction/admission policies and some Java based products. If you are curious, please see the [configuration file][sim-conf] for the complete list of supported policies and products.
+The simulator supports many other eviction policies and some Java based products. If you are curious, please see the [configuration file][sim-conf] for the complete list of supported policies and products.
 
 [cache-sim]: https://github.com/ben-manes/caffeine/wiki/Simulator
 [optimal-policy]: https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/opt/ClairvoyantPolicy.java
