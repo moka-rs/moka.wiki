@@ -49,10 +49,9 @@ of the workload.
 ## Benchmarks (Hit Ratio)
 
 Here are some benchmarking results. We used Caffeine cache's [simulator][cache-sim]
-written in Java, with a JNI-based Moka driver developed by us. (We will open-source
-the driver soon)
+written in Java, with a [JNI-based Moka driver][moka-driver] developed by us.
 
-We are comparing Moka v0.7.0's hit ratio against the following eviction policies
+We are comparing Moka v0.7.0's hit ratio against the following cache policies
 available in the simulator:
 
 - [Bélády's optimal policy][optimal-policy], for the theoretical upper bound.
@@ -70,6 +69,7 @@ and supports some Java-based cache products. If you are curious, please see the
 products.
 
 [cache-sim]: https://github.com/ben-manes/caffeine/wiki/Simulator
+[moka-driver]: https://github.com/moka-rs/caffeine-sim-drivers
 [optimal-policy]: https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/opt/ClairvoyantPolicy.java
 [trace-formats]: https://github.com/ben-manes/caffeine/wiki/Simulator#usage
 [sim-conf]: https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/resources/reference.conf
